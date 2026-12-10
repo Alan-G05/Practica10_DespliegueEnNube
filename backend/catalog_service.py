@@ -10,6 +10,10 @@ with open("./catalog.pkl", "rb") as file:
 class SongRequest(BaseModel):
     indices: list[int]
 
+@app.get("/")
+def status():
+    return {"status": "ok"}
+
 @app.get("/examples")
 def obtenerEjemplos(cantidad: int = 5):
     ejemplos = df_g.sample(cantidad)

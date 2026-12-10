@@ -1,4 +1,4 @@
-const API_URL = "https://URL-DEL-GATEWAY";
+const API_URL = "https://mu-d5601df9c2fd46da93525d050583116b.ecs.us-east-2.on.aws"
 
 async function cargarEjemplos() {
     const examplesContainer = document.getElementById("examples-container");
