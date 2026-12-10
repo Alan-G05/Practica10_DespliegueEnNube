@@ -1,0 +1,27 @@
+services:
+  catalog:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.catalog
+    ports:
+      - "5002:5002"
+
+  recommender:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.recommender
+    ports:
+      - "5003:5003"
+
+  gateway:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.gateway
+    ports:
+      - "5001:5001"
+    environment:
+      - CATALOG_URL=http://catalog:5002
+      - RECOMMENDER_URL=http://recommender:5003
+    depends_on:
+      - catalog
+      - recommender
