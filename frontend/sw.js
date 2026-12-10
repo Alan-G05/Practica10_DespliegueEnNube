@@ -36,7 +36,8 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-    if (event.request.url.includes(':5001/')) {
+    if (event.request.url.includes('.azurecontainerapps.io')) {
+    // if (event.request.url.includes('.on.aws')) { // para AWS
         event.respondWith(
             fetch(event.request).catch(() => {
                 return new Response(

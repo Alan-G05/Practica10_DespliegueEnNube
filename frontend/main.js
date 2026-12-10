@@ -1,4 +1,5 @@
-const API_URL = "https://mu-d5601df9c2fd46da93525d050583116b.ecs.us-east-2.on.aws"
+// const API_URL = "https://mu-d5601df9c2fd46da93525d050583116b.ecs.us-east-2.on.aws"
+const API_URL = "https://container-app-c73e.yellowdune-fbcdc149.canadacentral.azurecontainerapps.io"
 
 async function cargarEjemplos() {
     const examplesContainer = document.getElementById("examples-container");
